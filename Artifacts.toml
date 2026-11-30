@@ -1,160 +1,160 @@
 [[CLAPHost]]
 arch = "aarch64"
-git-tree-sha1 = "979c000bdf6d1eb4e7ccc15dda6472333417e376"
+git-tree-sha1 = "3f5c9d4690e3e045cd631b187aa0e02f530cdc48"
 os = "macos"
 
     [[CLAPHost.download]]
-    sha256 = "3672eedab3c85ce96d1b65539c70bf9a34a4c0cef52dd1dd0f7cf5480ade26db"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "e5a66199c92e942e051bf714b84f63661f357c9996641e03de4ea5b952d5a42e"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.aarch64-apple-darwin.tar.gz"
 [[CLAPHost]]
 arch = "aarch64"
-git-tree-sha1 = "3175c4599e720b7ba17fff0467727e9bca64e44f"
+git-tree-sha1 = "6963a452d4ecdd4d5308c5938b829fab53824a33"
 libc = "glibc"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "8bf9df7bba0efeefa742eca4019ec31ed4c9b9a0dec2ea08f29dd0f9553529b7"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "dd91b46a0f19f96d4f57101c0b5b84d882b201e2c0bbe9ee26a4a3765ff2e10a"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.aarch64-linux-gnu.tar.gz"
 [[CLAPHost]]
 arch = "aarch64"
-git-tree-sha1 = "96234cb3ec0ec238548073db90834bc7395bdb3f"
+git-tree-sha1 = "a6d4aa371891a2266da03784b4ad92ab7d1627ef"
 libc = "musl"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "7a20b2ff789fe868925b1931f639e0a1a06bcc25f135fc50fca81dc335418e0c"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.aarch64-linux-musl.tar.gz"
+    sha256 = "e2a0a1a382495fa1b91ff51bbb67671d71d30f42c2005ef6c0a204d556bcb3b3"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.aarch64-linux-musl.tar.gz"
 [[CLAPHost]]
 arch = "aarch64"
-git-tree-sha1 = "0df3f391b1f13f11ccda6b284eba6388a258300c"
+git-tree-sha1 = "f68918445a912b65795e8f44fce0a055e117cd40"
 os = "freebsd"
 
     [[CLAPHost.download]]
-    sha256 = "fe54ec24d0bd6a623ae511f10d724b05bb8dc819bfe9cf2bcff2451f3c0ad4ad"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "fa4f269f42fe105220f357e3e46d7add9d9f52aa13e024302dc51c89ccbbbc83"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.aarch64-unknown-freebsd.tar.gz"
 [[CLAPHost]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "89b802335275ebca3c9d92da50f39d6e2de1dd22"
+git-tree-sha1 = "67d53f5f3008a0b4c2acfd964b29884184b415c5"
 libc = "glibc"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "caa4b191c610518c8bf0ffe0fe06ef2a707892cf66a66d29416d226dba6ba027"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "3f257887153f6fb1deefd1c949f44106083f7bf33108c205923129eef9c4664f"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.armv6l-linux-gnueabihf.tar.gz"
 [[CLAPHost]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "23fbf74d3210d4ecae8f2f371629e632f7fba876"
+git-tree-sha1 = "b8975026dc7b3cb882f9da787269e7ef8232ad86"
 libc = "musl"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "78e936752a16829c473ebabcd1f9cfdea37ae8531162655ca084c9f43ec0ae84"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "7a9a41e1ebd052fa18884ab81c271e5503c26f8b156368962c29cc6fe5be912c"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.armv6l-linux-musleabihf.tar.gz"
 [[CLAPHost]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "32106f4ede00cdf3314e81c745c6f64b23c1aa09"
+git-tree-sha1 = "584312ff42bca749373e21e0f1df277a2bc20b41"
 libc = "glibc"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "a825af45ad16c5931d789a2313be495dbb5b65795c8fe02384ac2c058cfed7d7"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "69a096101fd7bbead9b9344a1e1cdcae0aecc988bc4ab7b7173bf45287da858d"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.armv7l-linux-gnueabihf.tar.gz"
 [[CLAPHost]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "9a4016482005be1947612fe3eadd032da466bfa5"
+git-tree-sha1 = "33a7dda14f3443b032604404f72b1f960634ab8e"
 libc = "musl"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "b1d7593bd32735e8610147b93fb9fc480c72f864be60ff86f4515a15e610f017"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "85c2a214f0f15787d0cf1cfed92e197e3feadf99cfaccd7dfa32657bd5aa5b74"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.armv7l-linux-musleabihf.tar.gz"
 [[CLAPHost]]
 arch = "i686"
-git-tree-sha1 = "d7142a4c68e9dafd6258ba98fb1dff8a1f76ffea"
+git-tree-sha1 = "3bd7b7667abe2853b1a3ffdcc73b2deb17703913"
 libc = "glibc"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "db36d5def577a4774dfeda7aea7c8092306ccbfd5c518cd5ee6796b3b2e861d3"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.i686-linux-gnu.tar.gz"
+    sha256 = "38e0395b5e0bf19400df056f9ff9c7b985191a742dbb7600a8b218568a596d90"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.i686-linux-gnu.tar.gz"
 [[CLAPHost]]
 arch = "i686"
-git-tree-sha1 = "bc017ace21dd3dd944b83bfc536aac69d0ec00ea"
+git-tree-sha1 = "0c38df1800d89324102bb3660b1f36d51eef0780"
 libc = "musl"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "64da409273af2225d414dfbb588a3e56f09444fcfc4bb8f14f275bdc933d761a"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.i686-linux-musl.tar.gz"
+    sha256 = "89ae758b4a0da3521c8344e3edc74ae76c7f83930cbb05609d1c3d956ae5d5d6"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.i686-linux-musl.tar.gz"
 [[CLAPHost]]
 arch = "i686"
-git-tree-sha1 = "081b5fe928dda2b459425386a0e1a5d83301ec83"
+git-tree-sha1 = "f95e3f90eb5b16aeb8ce38539778109001ff91dc"
 os = "windows"
 
     [[CLAPHost.download]]
-    sha256 = "abffb44652952cdd64b25fe77462324f4e61b3a7caa442cb536678c94b663dcb"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.i686-w64-mingw32.tar.gz"
+    sha256 = "256cc5ea60567692e76e2fca2c11dfc5804dcf829bb30323d0c88ac028cf1430"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.i686-w64-mingw32.tar.gz"
 [[CLAPHost]]
 arch = "powerpc64le"
-git-tree-sha1 = "af34f13eec3637a65fae25b19592500b0d5b7e63"
+git-tree-sha1 = "8149a19305fbc61c968aad02948215bff8209aba"
 libc = "glibc"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "79a993297fe8ed5500a1165a3335aafbf16ea4db597578801d674ae67083aca7"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "29354ef82748980e09d9e44d1f18bebb5afb394c063e7dd65a1f28c32bfd3985"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.powerpc64le-linux-gnu.tar.gz"
 [[CLAPHost]]
 arch = "riscv64"
-git-tree-sha1 = "f7e38f39025e0b73eed2a4e50934f8fb07911456"
+git-tree-sha1 = "7607671688706e11f451edd465373f3144b5b929"
 libc = "glibc"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "a2316140dc113eae77b2cfcaca7f6e827dfb97a1c1ff45b761240ec20c3b740c"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "df417319d3be24f48091f7585006528e61f96811c8f791a3197773e5268eee73"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.riscv64-linux-gnu.tar.gz"
 [[CLAPHost]]
 arch = "x86_64"
-git-tree-sha1 = "150c1c81251438fb3eb6b653fe030ecec3fc7979"
+git-tree-sha1 = "8d0f7e1f2bfed1ad3e86977a81ec3f4182c45ccc"
 os = "macos"
 
     [[CLAPHost.download]]
-    sha256 = "69261123af414e6859ee4cfd92c9c6017e283e7bed06f799f288d5c6c2e52639"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "53d8c33694536b7c3cb3858a9b8190de05aa18aef05414ed60df0d3f49a45559"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.x86_64-apple-darwin.tar.gz"
 [[CLAPHost]]
 arch = "x86_64"
-git-tree-sha1 = "a192151f87bfa78bbc53b4dfad3dd73d422489e6"
+git-tree-sha1 = "f413d5f3faa9836dc9397b80a78b8c5f6f0f3709"
 libc = "glibc"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "80fb050d166fc60fed18f7bb528b30ed9af45029a792049a2841fc56db037507"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "83122aec844c728e4e82b87560c8fe3fe18be9a37e27f237887af5a9611597f6"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.x86_64-linux-gnu.tar.gz"
 [[CLAPHost]]
 arch = "x86_64"
-git-tree-sha1 = "ac6e918d621020e37645367acea5e238b3617f49"
+git-tree-sha1 = "a01deafa813812495ea1d785b695f301fe2066e6"
 libc = "musl"
 os = "linux"
 
     [[CLAPHost.download]]
-    sha256 = "66eabae0815b89a6aadd34e852b11d53f5769c240c96f752dee09ccee10c8700"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.x86_64-linux-musl.tar.gz"
+    sha256 = "cc00d44293bbae3dbbdba6a8eb31a561383437bf6d243a7631a0ee0c596fffb5"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.x86_64-linux-musl.tar.gz"
 [[CLAPHost]]
 arch = "x86_64"
-git-tree-sha1 = "9fc86e6bf21d36adbe2f7200249763c60b232c3a"
+git-tree-sha1 = "2fba648797c8ad1796c850ebf1f58f0d147318ce"
 os = "freebsd"
 
     [[CLAPHost.download]]
-    sha256 = "29c3c1af0f623cdc4f7d6fcc4191c8337cbdcec98f55c8eef4a8d30e6f75f773"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "99233013a8061026e73fdbedec1f114e2a17bd056c906d97775eb7d3f264004d"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.x86_64-unknown-freebsd.tar.gz"
 [[CLAPHost]]
 arch = "x86_64"
-git-tree-sha1 = "bb8c39df4fb2288b65667e06688bdd57b5cb3ebf"
+git-tree-sha1 = "926a975358ebe924dc9132313d9580ed6e6d8ea2"
 os = "windows"
 
     [[CLAPHost.download]]
-    sha256 = "2397644e95e40283a15ef83ea56540717d334ad4eab2dbbc5cc1d7bb845b0ac4"
-    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.3.0+2/CLAPHost.v1.3.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "599108968bbf8a6111339de4604c43406fd02a7eeebad26773e7196f752305b4"
+    url = "https://github.com/JuliaBinaryWrappers/CLAPHost_jll.jl/releases/download/CLAPHost-v1.8.2+0/CLAPHost.v1.8.2.x86_64-w64-mingw32.tar.gz"
